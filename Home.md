@@ -4,6 +4,7 @@ Diese Wiki ergänzt den Code um ausführlichere Erklärungen auf Deutsch, währe
 
 ## Seiten
 
+- [Projektregeln zu Featurebranch](Projektregeln-zu-Featurebranch) — Präfixe für Featurebranch mit Beispiel
 - [script.js](script.js) — zentrale Firebase-Init-Datei, macht Auth + SDK-Funktionen global verfügbar
 - [auth-service.js](auth-service.js) — Login, Gast-Login, Registrierung
 - [login-status.js](login-status.js) — Redirect-Schutz für Seiten, die einen Login voraussetzen
